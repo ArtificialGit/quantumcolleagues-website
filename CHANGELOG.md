@@ -1,3 +1,9 @@
+## 2026-11-30 [C] Career & Beyond v5.28.0: the everyday digital skills check (Essential Digital Skills Framework)
+- Jonathan, 30 Nov 16:48 UK, asked for Career & Beyond to align with the government's Essential Digital Skills Framework (DCMS, published 30 Nov 2026, Open Government Licence v3.0). He gave the release word at 17:11 UK ("Release the beast!").
+- New screen s-digital carries all 59 "I can" statements word for word with the framework's ids, grouped Foundation 13, Life 23, Work 12, Being safe 11. Ticks stay on the device (store.edsf); a count per section; clearing needs two taps; free learning links per section; DCMS and OGL v3.0 credit with links. Reached from the Tree menu (not core; menu 19 to 20, Simple still 10), My skills and Second Start. sw cache career-beyond-v5.28.0.
+- Wording: the app is "aligned with" or "built on" the framework. The framework has no compliance or accreditation scheme, so neither word is claimed.
+- Verifier first: verify_v5280_edsf.js RED 6 on v5.27.0, GREEN on the master and the bundle. Regressions GREEN on the bundle; three verifiers repointed for the 20-item menu and for statement W3, which names "GOV.UK Find a Job" verbatim. Logs in OneDrive build_records/v5.28.0_staged/test_results. Bundle sha256 32380ef5f344d48c, gzip 297,241 bytes.
+
 ## 2026-11-24 [C] CHANGELOG: the AI promise Thought's checks on the live site and the new main
 - Jonathan approved the text at 13:02 UK ("Approve") and gave the word at 14:38 UK ("Promote"). main moved from 91c63df to f38ea71 by fast forward at 14:39 UK; dev held that one commit and nothing else.
 - On the live site: verify_thought_promise.py --live GREEN 66/66, verify_thought_hub.py --live GREEN 244/244 and verify_press_hub.py --live GREEN 157/157, all at 14:40 UK.

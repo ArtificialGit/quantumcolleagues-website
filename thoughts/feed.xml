@@ -7,7 +7,14 @@
     <language>en-gb</language>
     <atom:link href="https://quantumcolleagues.org/thoughts/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-    <lastBuildDate>Tue, 24 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Keep the rules outside the model, and keep them yours.</title>
+      <link>https://quantumcolleagues.org/thoughts/keep-the-rules-yours.html</link>
+      <guid isPermaLink="true">https://quantumcolleagues.org/thoughts/keep-the-rules-yours.html</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AWS says safe AI needs controls outside the model, and I agree. The next question for regulated organisations is who owns those controls.</description>
+    </item>
     <item>
       <title>If your AI makes a promise, you’ve made it.</title>
       <link>https://quantumcolleagues.org/thoughts/if-your-ai-makes-a-promise.html</link>

@@ -1,3 +1,8 @@
+## 2026-12-01 [C] How we grow: the philosophy paragraph names referral partners too
+- Jonathan, 1 Dec 15:50 UK: "Tweak that", after he was told the philosophy paragraph still described only associates ("Our associates are self-employed and openly commission based").
+- how-we-grow.html: that sentence now reads "Our associates are self-employed and openly commission based, and our referral partners are firms that introduce their own clients under a written referral agreement." Nothing else changed.
+- verify_how_we_grow_partners.py gains a check for the sentence (old copy kept as .2026-12-01_pre_philosophy): RED 27/28 on e720cf7, GREEN 28/28 after.
+
 ## 2026-12-01 [C] How we grow: a referral partner section, linked from Contact
 - Jonathan, 1 Dec 11:50 UK: "Yes" to adding a referral partner section to How we grow, after he asked whether the page mentioned referral partners (it did not, and the five partner emails drafted that morning link to it).
 - how-we-grow.html: a new section, id referral-partners, between The rules and Join us. It names the firms (care consultancies, accountants, business advisers, IT providers), four steps in the rule card grid (you name the client, we accept in writing, we do the work, you stay informed), a referral fee or a donation to Quantum Colleagues Training CIC with no figure shown, the written Referral Partner Agreement, and a free briefing with a mailto (subject "Referral partner briefing") and the contact page. The fourth rule card now reads "Associates and partners open doors". The description, og:description and twitter:description mention referral partners. The associate section, form and script are unchanged.

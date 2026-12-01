@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Office: private AI for principals and family offices | QuantumColleagues™</title>
+    <meta name="description" content="Private AI for principals, families and their offices. A bespoke Admin Core, a private assistant and your own model, made to measure and kept on hardware you own.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="QuantumColleagues™">
+    <meta property="og:title" content="Private Office: private AI for principals and family offices | QuantumColleagues™">
+    <meta property="og:description" content="Private AI for principals, families and their offices. A bespoke Admin Core, a private assistant and your own model, made to measure and kept on hardware you own.">
+    <meta property="og:url" content="https://quantumcolleagues.org/private-office.html">
+    <link rel="canonical" href="https://quantumcolleagues.org/private-office.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://quantumcolleagues.org/private-office.html#service","name":"Private Office, private AI for principals and family offices","serviceType":"Bespoke private AI and AI colleagues","description":"Private AI for principals, families and their offices. A bespoke Admin Core, a private assistant and your own model, made to measure and kept on hardware you own.","url":"https://quantumcolleagues.org/private-office.html","areaServed":"GB","provider":{"@type":"Organization","@id":"https://quantumcolleagues.org/#org","name":"QuantumColleagues","url":"https://quantumcolleagues.org"},"audience":{"@type":"Audience","name":"Principals, family offices and their advisers"}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --navy:         #050830;
+            --trafalgar:    #1C3E5E;
+            --teal:         #2D8C6F;
+            --paper:        #F5F2F2;
+            --stone:        #ECE7E6;
+            --warm-div:     #E0D9D9;
+            --dusk:         #6F6772;
+            --warm-ink:     #352F38;
+            --teal-tint:    #E4F0EB;
+            --traf-tint:    #E2E8EF;
+            --teal-on-dark: #8FC9B4;
+        }
+        body { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif; background-color: var(--paper); color: var(--warm-ink); line-height: 1.6; }
+        header { padding: 1.5rem 3rem; border-bottom: 1px solid var(--warm-div); display: flex; align-items: center; justify-content: space-between; }
+        .logo-text { font-size: 1.4rem; letter-spacing: -0.3px; color: #050830; }
+        .logo-text .light { font-weight: 300; } .logo-text .bold { font-weight: 700; } .logo-text .dot { color: #2D8C6F; font-weight: 700; }
+        .back-link { font-size: 0.85rem; color: var(--trafalgar); text-decoration: none; font-weight: 500; }
+        .back-link:hover { text-decoration: underline; }
+        .strapline-strip { background: var(--stone); border-bottom: 1px solid var(--warm-div); padding: 0.7rem 1rem; text-align: center; }
+        .strapline-text { font-size: 0.78rem; font-weight: 400; color: var(--dusk); letter-spacing: 0.18em; text-transform: uppercase; }
+        .strapline-text .dot { color: #2D8C6F; font-weight: 700; }
+        .page { max-width: 1100px; margin: 0 auto; padding: 3rem 2rem; }
+        .page-title { font-size: 2.2rem; font-weight: 300; color: #050830; margin-bottom: 0.3rem; letter-spacing: -0.5px; }
+        .divider { height: 1px; background: var(--warm-div); margin-bottom: 1.5rem; }
+        .lede { font-size: 0.95rem; color: var(--warm-ink); line-height: 1.7; margin-bottom: 2rem; max-width: 900px; }
+        .ac-eyebrow { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.5rem; }
+        .ac-cta { margin-bottom: 0.5rem; }
+        .ac-cta a { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--trafalgar); text-decoration: none; border-bottom: 2px solid var(--teal); padding-bottom: 0.2rem; }
+        .ac-cta a:hover { color: #163248; }
+        /* ===== WHAT YOU GET: bullets + tile ===== */
+        .feature-row { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: start; margin: 2rem 0; }
+        .feature-list .item { margin-bottom: 1.2rem; }
+        .feature-list .item-title { display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.2rem; }
+        .feature-list .item-bullet { color: var(--trafalgar); font-size: 0.6rem; margin-top: 0.4rem; flex-shrink: 0; }
+        .feature-list .item-title span { font-size: 0.95rem; font-weight: 600; color: #050830; }
+        .feature-list .item-desc { font-size: 0.85rem; color: var(--dusk); margin-left: 1rem; line-height: 1.55; }
+        .social-img { width: 100%; border-radius: 12px; box-shadow: 0 6px 32px rgba(5,8,48,0.14); display: block; }
+        .section-break { height: 1px; background: var(--warm-div); margin: 3rem 0 2rem; }
+        .section-title { font-size: 1.8rem; font-weight: 300; color: #050830; margin-bottom: 0.3rem; }
+        .section-subtitle { font-size: 0.9rem; color: var(--dusk); margin-bottom: 2rem; }
+        /* ===== HOW AN ENGAGEMENT RUNS ===== */
+        .stages { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 0; align-items: start; margin-bottom: 2rem; }
+        .stage-box { background: #ffffff; border: 1px solid var(--warm-div); border-top: 3px solid var(--trafalgar); border-radius: 4px; padding: 1.5rem; }
+        .stage-box h3 { font-size: 1rem; font-weight: 700; color: #050830; margin-bottom: 0.3rem; }
+        .stage-box .stage-num { font-size: 0.75rem; color: var(--trafalgar); font-weight: 600; letter-spacing: 0.1em; margin-bottom: 0.4rem; }
+        .stage-box .stage-body { font-size: 0.85rem; color: var(--dusk); line-height: 1.55; margin-bottom: 0.6rem; }
+        .stage-box .stage-tag { font-size: 0.78rem; font-weight: 600; color: var(--dusk); }
+        .arrow { display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--trafalgar); font-weight: 700; padding: 0 0.5rem; margin-top: 3rem; }
+        .close-line { font-size: 1.05rem; font-weight: 500; color: #050830; margin-top: 0.5rem; }
+        /* ===== AI FIRST STEPS (29 Sep 2026) ===== */
+        .first-steps { background: var(--teal-tint); border-top: 3px solid var(--teal); border-radius: 4px; padding: 1.8rem 1.8rem 1.6rem; margin: 0 0 2rem; scroll-margin-top: 90px; }
+        .first-steps h2 { font-size: 1.6rem; font-weight: 700; color: #050830; margin: 0.2rem 0 0.6rem; }
+        .first-steps .fs-lede { font-size: 1rem; line-height: 1.6; color: #050830; max-width: 760px; }
+        .first-steps .fs-price { display: flex; align-items: baseline; gap: 0.8rem; flex-wrap: wrap; margin: 1rem 0 0.6rem; }
+        .first-steps .fs-price strong { font-size: 2rem; font-weight: 700; color: #050830; }
+        .first-steps .fs-price span { font-size: 0.95rem; color: var(--dusk); }
+        .first-steps ul { margin: 0.4rem 0 1rem 1.2rem; font-size: 0.92rem; line-height: 1.6; color: var(--dusk); }
+        .first-steps .fs-charity { font-size: 0.92rem; font-weight: 600; color: #050830; margin-bottom: 1rem; }
+        .fs-btn { display: inline-block; background: #1F6B53; color: #fff; font-weight: 600; font-size: 0.9rem; padding: 0.7rem 1.4rem; border-radius: 4px; text-decoration: none; }
+        .fs-btn:hover, .fs-btn:focus { background: #050830; }
+        .fs-btn:focus-visible { outline: 3px solid #2D8C6F; outline-offset: 2px; }
+        /* ===== THREE WAYS TO START ===== */
+        .offers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2rem; }
+        .offer-cta { display: inline-block; margin-top: 0.8rem; font-size: 0.85rem; font-weight: 600; color: var(--teal); text-decoration: none; }
+        .offer-cta:hover { text-decoration: underline; }
+        /* ===== WHO IT IS FOR ===== */
+        .columns { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin: 2rem 0; }
+        .column { border-top: 3px solid var(--trafalgar); padding-top: 1.2rem; }
+        .column h3 { font-size: 1.1rem; font-weight: 600; color: var(--trafalgar); margin-bottom: 0.2rem; }
+        .column .col-subtitle { font-size: 0.8rem; color: var(--dusk); font-weight: 400; margin-bottom: 1rem; }
+        .column p { font-size: 0.85rem; color: var(--dusk); line-height: 1.55; }
+        /* ===== THE MODEL ===== */
+        .model-box { background: var(--teal-tint); border-radius: 4px; padding: 1.4rem 1.6rem; max-width: 900px; font-size: 0.92rem; line-height: 1.7; }
+        .model-box a { color: var(--teal); font-weight: 600; text-decoration: none; }
+        .model-box a:hover { text-decoration: underline; }
+        /* ===== ENQUIRY ===== */
+        .join-section { background: var(--stone); border-top: 3px solid var(--trafalgar); padding: 3rem 2rem; text-align: center; }
+        .join-inner { max-width: 520px; margin: 0 auto; }
+        .join-title { font-size: 1.3rem; font-weight: 600; color: #050830; margin-bottom: 0.5rem; }
+        .join-sub { font-size: 0.88rem; color: var(--dusk); margin-bottom: 1.4rem; line-height: 1.5; }
+        .join-form { display: flex; flex-direction: column; gap: 0.6rem; max-width: 460px; margin: 0 auto; }
+        .join-input { width: 100%; padding: 0.65rem 1rem; border: 1px solid var(--warm-div); border-radius: 4px; font-family: 'Poppins', sans-serif; font-size: 0.88rem; color: var(--warm-ink); outline: none; background: #fff; }
+        .join-input:focus { border-color: var(--trafalgar); }
+        textarea.join-input { min-height: 110px; resize: vertical; }
+        .join-btn { padding: 0.65rem 1.4rem; background: var(--trafalgar); color: #fff; border: none; border-radius: 4px; font-family: 'Poppins', sans-serif; font-size: 0.88rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+        .join-btn:hover { background: #163248; }
+        .join-thanks { font-size: 0.88rem; color: var(--trafalgar); font-weight: 500; margin-top: 0.6rem; }
+        /* ===== FOOTER ===== */
+        footer { border-top: 1px solid var(--warm-div); margin-top: 3rem; padding: 1.5rem 3rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; }
+        footer a { color: var(--trafalgar); text-decoration: none; font-weight: 500; }
+        footer .right { color: var(--dusk); }
+        @media (max-width: 768px) {
+            header { padding: 1rem 1.5rem; }
+            .page { padding: 2rem 1.5rem; }
+            .page-title { font-size: 1.6rem; }
+            .section-title { font-size: 1.4rem; }
+            .feature-row { grid-template-columns: 1fr; }
+            .columns { grid-template-columns: 1fr; gap: 1.5rem; }
+            .stages { grid-template-columns: 1fr; gap: 1rem; }
+            .offers { grid-template-columns: 1fr; gap: 1rem; }
+            .arrow { margin-top: 0; transform: rotate(90deg); padding: 0.3rem; }
+            footer { flex-direction: column; gap: 0.5rem; text-align: center; padding: 1.5rem; }
+        }
+        .qa dl { max-width: 900px; margin-top: 1.2rem; } .qa dt { font-weight: 600; color: #050830; margin: 1.3rem 0 0.35rem; } .qa dd { margin: 0; font-size: 0.95rem; line-height: 1.7; color: var(--warm-ink); }
+    </style>
+<style>.faces-ribbon{position:relative;height:82px;overflow:hidden;background:#050830;border-top:1px solid #e6e6e6;border-bottom:1px solid #e6e6e6;}#ribbonMosaic{position:absolute;inset:0;display:grid;grid-auto-rows:82px;gap:2px;}#ribbonMosaic .rt{background-color:#0d1240;background-size:cover;background-position:center;opacity:0;transition:opacity .6s ease;}.ribbon-overlay{position:absolute;inset:0;background:rgba(5,8,48,0.22);pointer-events:none;}</style><meta property="og:image" content="https://quantumcolleagues.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="QuantumColleagues Private Office: private AI that answers to you">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Private Office: private AI for principals and family offices | QuantumColleagues™">
+<meta name="twitter:description" content="Private AI for principals, families and their offices. A bespoke Admin Core, a private assistant and your own model, made to measure and kept on hardware you own.">
+<meta name="twitter:image" content="https://quantumcolleagues.org/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+/* Private Office (1 Dec 2026): the deck's luxury look on the house page */
+.po-hero{position:relative;overflow:hidden;background:#050830;color:#fff;min-height:560px}
+.po-mosaic{position:absolute;inset:0;overflow:hidden}
+.po-tint{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(5,8,48,.97) 0%,rgba(5,8,48,.88) 52%,rgba(5,8,48,.55) 100%)}
+.po-hero-inner{position:relative;max-width:1100px;margin:0 auto;padding:6.5rem 2rem 6rem}
+.po-kicker{font-size:.72rem;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:#7FE0C4;margin-bottom:1.6rem}
+.po-hero h1{font-weight:300;font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.08;letter-spacing:-.025em;max-width:780px;color:#fff}
+.po-hero h1 b{font-weight:500;color:#7FE0C4}
+.po-rule{width:56px;height:2px;background:#2D8C6F;margin:2rem 0 1.5rem}
+.po-hero .po-lede{font-size:1.12rem;font-weight:300;line-height:1.7;color:rgba(255,255,255,.86);max-width:580px;margin-bottom:2.4rem}
+.po-btn{display:inline-block;border:1px solid #7FE0C4;color:#fff;padding:.9rem 1.7rem;font-size:.76rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;transition:background .25s,color .25s}
+.po-btn:hover,.po-btn:focus{background:#7FE0C4;color:#050830}
+.po-btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.po-credit{position:absolute;right:1rem;bottom:.7rem;font-size:.66rem;color:rgba(255,255,255,.6);letter-spacing:.04em}
+.po-sec{max-width:1100px;margin:0 auto;padding:5.5rem 2rem}
+.po-eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:#1F6B53;margin-bottom:1rem}
+.po-h2{font-weight:300;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.14;letter-spacing:-.02em;color:#050830}
+.po-h2 b{font-weight:500}
+.po-sub{font-size:1.02rem;font-weight:300;line-height:1.75;color:var(--warm-ink);max-width:660px;margin-top:1.1rem}
+.po-offers{display:grid;grid-template-columns:repeat(4,1fr);gap:2.2rem;margin-top:3.2rem}
+.po-offer{border-top:1px solid #2D8C6F;padding-top:1.7rem}
+.po-medal{position:relative;width:74px;height:74px;border-radius:50%;background:#050830;color:#7FE0C4;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px var(--paper),0 0 0 4px rgba(45,140,111,.6);margin:4px 0 1.3rem 4px}
+.po-medal::after{content:"";position:absolute;inset:5px;border-radius:50%;border:1px solid rgba(127,224,196,.38)}
+.po-medal svg{width:50px;height:50px;fill:none;stroke:currentColor;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.po-medal-light{width:52px;height:52px;background:#fff;color:#050830;box-shadow:0 0 0 1px rgba(45,140,111,.7);margin:2px auto .55rem}
+.po-medal-light::after{inset:4px;border-color:rgba(45,140,111,.28)}
+.po-medal-light svg{width:36px;height:36px;stroke-width:1.35}
+.po-no{font-size:.7rem;font-weight:500;letter-spacing:.24em;color:#2D8C6F;margin-bottom:.35rem}
+.po-offer h3{font-size:1.18rem;font-weight:500;color:#050830;margin-bottom:.5rem}
+.po-offer p{font-size:.92rem;line-height:1.7;color:var(--warm-ink)}
+.po-offer .po-fine{font-size:.76rem;color:var(--dusk);margin-top:.7rem;letter-spacing:.02em}
+.po-band{margin-top:3.4rem;background:#050830;color:#fff;padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.po-band b{font-weight:500;font-size:1.12rem}
+.po-band span{font-weight:300;font-size:.92rem;color:rgba(255,255,255,.82)}
+.po-white{background:#fff;border-top:1px solid var(--warm-div);border-bottom:1px solid var(--warm-div)}
+.po-office{display:grid;grid-template-columns:1fr 1.12fr;gap:4rem;align-items:start}
+.po-caps{list-style:none;margin:1.8rem 0 0;padding:0;border-top:1px solid var(--warm-div)}
+.po-caps li{display:grid;grid-template-columns:2.2rem 1fr;padding:.85rem 0;border-bottom:1px solid var(--warm-div);font-size:.93rem;line-height:1.6;color:var(--warm-ink)}
+.po-caps .n{font-size:.74rem;font-weight:500;color:#2D8C6F;letter-spacing:.08em;padding-top:.15rem}
+.po-caps b{font-weight:500;color:#050830}
+.po-crew{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;margin-top:1.8rem}
+.po-crew div{text-align:center;font-size:.72rem;line-height:1.3;color:var(--dusk);letter-spacing:.02em}
+.po-fig{margin:0}
+.po-fig .po-frame{border:1px solid var(--warm-div);border-radius:6px;overflow:hidden;box-shadow:0 12px 40px rgba(5,8,48,.16);aspect-ratio:1600/780;background:#0d1240}
+.po-fig img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 63.6%}
+.po-fig figcaption{font-size:.78rem;color:var(--dusk);margin-top:.7rem;line-height:1.5}
+.po-quote{background:#050830;color:#fff;padding:1.5rem 1.8rem;margin-top:1.8rem;display:grid;grid-template-columns:1.8rem 1fr;gap:.6rem}
+.po-quote .mk{font-size:2.4rem;line-height:.8;color:#7FE0C4;font-weight:300}
+.po-quote p{font-size:.98rem;font-weight:300;line-height:1.7;color:rgba(255,255,255,.92)}
+.po-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:1.6rem}
+.po-facts div{border-top:2px solid #2D8C6F;padding-top:.6rem;font-size:.8rem;color:var(--dusk);line-height:1.4}
+.po-facts b{display:block;font-size:1.5rem;font-weight:300;color:#050830;line-height:1.2}
+.po-more{font-size:.85rem;color:var(--dusk);margin-top:2.4rem;font-style:italic}
+.po-dark{background:#050831;color:#fff}
+.po-dark .po-eyebrow{color:#7FE0C4}
+.po-dark .po-h2{color:#fff}.po-dark .po-h2 b{color:#7FE0C4}
+.po-dark .po-sub{color:rgba(255,255,255,.8)}
+.po-bracton{display:flex;align-items:center;gap:.6rem;font-size:1.05rem;font-weight:500;color:#fff;margin-bottom:2rem}
+.po-crown{width:26px;height:26px;fill:none;stroke:#7FE0C4;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.po-tiles{display:grid;grid-template-columns:repeat(4,1fr);column-gap:2rem;row-gap:2.2rem;margin-top:3rem}
+.po-tiles div{border-top:1px solid rgba(127,224,196,.5);padding-top:1rem;font-size:.9rem;line-height:1.6;color:rgba(255,255,255,.74)}
+.po-tiles .no{display:block;font-size:.68rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#7FE0C4;margin-bottom:.5rem}
+.po-tiles b{display:block;color:#fff;font-weight:500;font-size:1.06rem;margin-bottom:.25rem}
+.po-tiles .all{border-top:2px solid #7FE0C4}.po-tiles .all b{color:#7FE0C4}
+.po-lives{display:grid;grid-template-columns:12rem 1fr 1fr;gap:2.5rem;margin-top:3.4rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.16);align-items:start}
+.po-lives .k{font-size:.72rem;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#7FE0C4;padding-top:.3rem}
+.po-lives .big{font-size:1.3rem;font-weight:300;color:#fff;line-height:1.45}
+.po-lives p{font-size:.92rem;line-height:1.7;color:rgba(255,255,255,.76)}
+.po-safe-foot{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-top:2.6rem;font-size:.85rem;color:rgba(255,255,255,.66)}
+.po-safe-foot a{color:#7FE0C4;font-weight:500;text-decoration:none;border-bottom:1px solid rgba(127,224,196,.6)}
+.po-safe-foot a:hover{color:#fff}
+.po-steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:3rem}
+.po-steps div{padding:1.6rem 1.8rem 1.7rem;color:rgba(255,255,255,.88);font-weight:300;font-size:.95rem;line-height:1.65}
+.po-steps small{display:block;font-size:.7rem;font-weight:500;letter-spacing:.24em;color:rgba(255,255,255,.72);margin-bottom:.5rem}
+.po-steps b{display:block;font-size:1.15rem;font-weight:500;color:#fff;margin-bottom:.35rem}
+.po-steps .s1{background:#2D8C6F}.po-steps .s2{background:#2D648C}.po-steps .s3{background:#050830}
+.po-lower{display:grid;grid-template-columns:1.15fr 1fr;gap:3.5rem;margin-top:3.2rem;align-items:stretch}
+.po-k2{font-size:.72rem;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#2D648C;margin-bottom:1rem}
+.po-commit{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:2rem;grid-auto-rows:minmax(3.6rem,auto);border-top:1px solid var(--warm-div)}
+.po-commit li{position:relative;display:flex;align-items:center;padding:.6rem 0 .6rem 1.2rem;border-bottom:1px solid var(--warm-div);font-size:.9rem;line-height:1.5;color:var(--warm-ink)}
+.po-commit li::before{content:"";position:absolute;left:0;top:50%;margin-top:-3px;width:6px;height:6px;background:#2D8C6F}
+.po-founder{background:#050830;color:#fff;padding:2rem 2.2rem;display:flex;flex-direction:column;justify-content:center;margin:0}
+.po-founder p{font-size:1.08rem;font-weight:300;line-height:1.7;margin-bottom:1.2rem}
+.po-founder footer{all:unset;display:block;font-size:.8rem;color:rgba(255,255,255,.68);line-height:1.5}
+.po-founder footer b{color:#7FE0C4;font-weight:500}
+.po-mission{display:flex;justify-content:space-between;align-items:center;gap:2rem;margin-top:3rem;padding-top:1.6rem;border-top:2px solid #2D8C6F}
+.po-mission p{font-size:.92rem;line-height:1.65;color:var(--dusk);max-width:640px}
+.po-badges{display:flex;gap:1rem;align-items:center}.po-badges img{height:56px;width:auto;display:block}
+.join-section{background:#050830;border-top:none;padding:5rem 2rem}
+.join-section .join-title{color:#fff;font-weight:300;font-size:2rem;letter-spacing:-.01em}
+.join-section .join-sub{color:rgba(255,255,255,.8)}
+.join-section .join-input{background:#fff;border-color:rgba(255,255,255,.3)}
+.join-section .join-btn{background:#2D8C6F;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.join-section .join-btn:hover{background:#1F6B53}
+.join-section .join-thanks{color:#7FE0C4}
+.join-section p[style]{color:rgba(255,255,255,.62)!important}
+.join-section p[style] a{color:rgba(255,255,255,.8)!important}
+@media (max-width:900px){
+.po-offers,.po-tiles{grid-template-columns:repeat(2,1fr)}
+.po-office,.po-lower{grid-template-columns:1fr;gap:2.5rem}
+.po-lives{grid-template-columns:1fr;gap:1rem}
+.po-steps{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+.po-offers,.po-tiles,.po-commit{grid-template-columns:1fr}
+.po-crew{grid-template-columns:repeat(3,1fr);row-gap:1rem}
+.po-facts{grid-template-columns:1fr}
+.po-hero-inner{padding:4.5rem 1.5rem 4.5rem}.po-sec{padding:4rem 1.5rem}
+.po-mission{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <span class="logo-text">
+            <span class="light">Quantum</span><span class="bold">Colleagues</span><span class="dot">.</span>
+        </span>
+        <a href="products.html" class="back-link">&larr; Products &amp; Services</a>
+    </header>
+
+    <!-- STRAPLINE -->
+    <div class="strapline-strip">
+        <span class="strapline-text">Do some good with AI<span class="dot">.</span></span>
+    </div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="po-portico" viewBox="0 0 48 48"><path d="M8 18 L24 8 L40 18 Z"/><path d="M10 21.5 H38"/><path d="M13 21.5 V34 M19.5 21.5 V34 M28.5 21.5 V34 M35 21.5 V34"/><path d="M9.5 35 H38.5 M7.5 38.5 H40.5"/></symbol>
+<symbol id="po-watch" viewBox="0 0 48 48"><circle cx="24" cy="10" r="2.6"/><path d="M22 13.5 H26 V16 H22 Z"/><circle cx="24" cy="28" r="11.5"/><circle cx="24" cy="28" r="9" opacity="0.45"/><path d="M24 21.5 V28 L28.5 31"/><path d="M24 17.8 V19.2 M34.2 28 H32.8 M24 38.2 V36.8 M13.8 28 H15.2"/></symbol>
+<symbol id="po-key" viewBox="0 0 48 48"><circle cx="15" cy="24" r="7"/><circle cx="15" cy="24" r="2.4"/><path d="M22 24 H40"/><path d="M34 24 V29.5 M38.5 24 V28"/></symbol>
+<symbol id="po-rings" viewBox="0 0 48 48"><circle cx="19" cy="24" r="9.5"/><circle cx="29" cy="24" r="9.5"/></symbol>
+<symbol id="po-letter" viewBox="0 0 48 48"><rect x="9" y="14" width="30" height="21" rx="1.5"/><path d="M9.5 15 L24 26 L38.5 15"/><circle cx="24" cy="27.5" r="3.4"/></symbol>
+<symbol id="po-folio" viewBox="0 0 48 48"><path d="M15 9 H29 L35 15 V39 H15 Z"/><path d="M29 9 V15 H35"/><path d="M19.5 22 H30.5 M19.5 27 H30.5 M19.5 32 H26.5"/></symbol>
+<symbol id="po-scales" viewBox="0 0 48 48"><circle cx="24" cy="10" r="1.6"/><path d="M24 11.6 V37 M17 38.5 H31 M11 15.5 H37"/><path d="M11 15.5 L7.5 25.5 M11 15.5 L14.5 25.5 M7.5 25.5 Q11 29.5 14.5 25.5"/><path d="M37 15.5 L33.5 25.5 M37 15.5 L40.5 25.5 M33.5 25.5 Q37 29.5 40.5 25.5"/></symbol>
+<symbol id="po-people" viewBox="0 0 48 48"><circle cx="19" cy="18" r="4.6"/><path d="M10.5 36 C10.5 29.5 14.5 26 19 26 C23.5 26 27.5 29.5 27.5 36"/><circle cx="30.5" cy="19.5" r="4"/><path d="M27.8 27.6 C28.7 27.2 29.6 27 30.5 27 C34.5 27 38 30 38 35.5"/></symbol>
+<symbol id="po-laurel" viewBox="0 0 48 48"><path d="M8 19 L24 12 L40 19 L24 26 Z"/><path d="M15 22.5 V30.5 C15 33 19 35 24 35 C29 35 33 33 33 30.5 V22.5"/><path d="M40 19 V28"/></symbol>
+<symbol id="po-compass" viewBox="0 0 48 48"><circle cx="24" cy="10.5" r="2.2"/><path d="M23 12.6 L14 38.5 M25 12.6 L34 38.5"/><path d="M16.8 30 Q24 34.2 31.2 30"/></symbol>
+</defs></svg>
+
+    <!-- PRIVATE OFFICE: HERO -->
+    <section class="po-hero">
+      <div class="po-mosaic" data-qc-faces data-tile="96" aria-hidden="true"></div>
+      <div class="po-tint"></div>
+      <div class="po-hero-inner">
+        <p class="po-kicker">Private Office</p>
+        <h1>Your private office, run by AI colleagues who <b>answer to you.</b></h1>
+        <div class="po-rule"></div>
+        <p class="po-lede">Private AI for you, your family and your office. We make it to measure, and it stays on hardware you own.</p>
+        <a class="po-btn" href="#enquire">Ask for a private conversation</a>
+      </div>
+      <span class="po-credit">Photos: Pexels</span>
+    </section>
+
+    <!-- WHAT WE BUILD -->
+    <section class="po-sec">
+      <p class="po-eyebrow">What we build</p>
+      <h2 class="po-h2">Made to measure, <b>and never shared.</b></h2>
+      <p class="po-sub">We build private AI around the way you live and work. You can start with one, or have all four.</p>
+      <div class="po-offers">
+        <div class="po-offer"><div class="po-medal"><svg aria-hidden="true" focusable="false"><use href="#po-portico"/></svg></div><div class="po-no">01</div><h3>Your office</h3><p>Admin Core, made bespoke. A team of AI colleagues takes the paperwork off the people who run your affairs.</p></div>
+        <div class="po-offer"><div class="po-medal"><svg aria-hidden="true" focusable="false"><use href="#po-watch"/></svg></div><div class="po-no">02</div><h3>Your assistant</h3><p>Proust, our private assistant, works inside your own email and diary. It arranges meetings and briefs you each morning.</p></div>
+        <div class="po-offer"><div class="po-medal"><svg aria-hidden="true" focusable="false"><use href="#po-key"/></svg></div><div class="po-no">03</div><h3>Your own model</h3><p>A private AI that knows your world. We tune it to your papers and your way of working, and you talk to it in a chat that never leaves your network.</p><p class="po-fine">An open model, tuned with LoRA.</p></div>
+        <div class="po-offer"><div class="po-medal"><svg aria-hidden="true" focusable="false"><use href="#po-rings"/></svg></div><div class="po-no">04</div><h3>Your technology</h3><p>We join it all to what you already use: your email, diaries, document stores and accounts. You keep what works.</p></div>
+      </div>
+      <div class="po-band"><b>Every one runs on hardware you own.</b><span>A person you’ve named decides anything that matters.</span></div>
+    </section>
+
+    <!-- YOUR OFFICE -->
+    <div class="po-white">
+    <section class="po-sec po-office">
+      <div>
+        <p class="po-eyebrow">Your office</p>
+        <h2 class="po-h2">One colleague, <b>named by you.</b></h2>
+        <p class="po-sub">Admin Core is a team of AI colleagues that runs the back office. We shape it around your household, and it takes the name you give it.</p>
+        <ul class="po-caps">
+          <li><span class="n">01</span><span><b>Correspondence.</b> It sorts the inbox overnight and drafts replies for approval.</span></li>
+          <li><span class="n">02</span><span><b>Your papers.</b> It answers from your own documents and names its source.</span></li>
+          <li><span class="n">03</span><span><b>Household and staff.</b> It keeps records in order and flags certificates before they lapse.</span></li>
+          <li><span class="n">04</span><span><b>The record.</b> It logs every action, so you always know who approved what.</span></li>
+        </ul>
+        <div class="po-crew">
+          <div><div class="po-medal po-medal-light"><svg aria-hidden="true" focusable="false"><use href="#po-letter"/></svg></div>Letters</div>
+          <div><div class="po-medal po-medal-light"><svg aria-hidden="true" focusable="false"><use href="#po-folio"/></svg></div>Your papers</div>
+          <div><div class="po-medal po-medal-light"><svg aria-hidden="true" focusable="false"><use href="#po-scales"/></svg></div>Compliance</div>
+          <div><div class="po-medal po-medal-light"><svg aria-hidden="true" focusable="false"><use href="#po-people"/></svg></div>People</div>
+          <div><div class="po-medal po-medal-light"><svg aria-hidden="true" focusable="false"><use href="#po-laurel"/></svg></div>Training</div>
+          <div><div class="po-medal po-medal-light"><svg aria-hidden="true" focusable="false"><use href="#po-compass"/></svg></div>Projects</div>
+        </div>
+        <p class="po-more">If your affairs need more, we build it on the same foundations.</p>
+      </div>
+      <div>
+        <figure class="po-fig">
+          <div class="po-frame"><img src="admin-core-model-poster.jpg" alt="Admin Core’s operating model: your named people at the top, the approval gate in the middle, and the AI colleagues beneath" width="1600" height="1000" loading="lazy"></div>
+          <figcaption>How Admin Core works: your people decide, the approval gate holds, and the AI colleagues prepare the work beneath.</figcaption>
+        </figure>
+        <div class="po-quote"><div class="mk" aria-hidden="true">&ldquo;</div><p>Your staff already use public AI, so your affairs sit on someone else’s servers, on someone else’s terms. Admin Core keeps them on yours.</p></div>
+        <div class="po-facts"><div><b>Live</b>with clients today</div><div><b>10 days</b>from signed order to live</div><div><b>Your hardware</b>your data stays at home</div></div>
+      </div>
+    </section>
+    </div>
+
+    <!-- HOW IT STAYS SAFE -->
+    <div class="po-dark">
+    <section class="po-sec">
+      <div class="po-bracton"><svg viewBox="0 0 24 24" class="po-crown" aria-hidden="true" focusable="false"><path d="M4.6 5.4 L19.4 5.6"></path><path d="M5.4 19.1 L5.5 11.4 L9.1 14.6 L12 8.9 L14.9 14.5 L18.6 11.5 L18.5 19 L5.3 19.2"></path></svg><span>Bracton</span></div>
+      <p class="po-eyebrow">How it stays safe</p>
+      <h2 class="po-h2">Seven protections <b>around the model.</b></h2>
+      <p class="po-sub">Most AI safety asks the model to behave. Ours doesn’t need to. Bracton is plain code around the model, and it gives the same answer every time.</p>
+      <div class="po-tiles">
+        <div><span class="no">01</span><b>Guarded inputs</b>Our code checks everything before the model sees it.</div>
+        <div><span class="no">02</span><b>No direct power</b>It drafts and proposes. It holds no send button.</div>
+        <div><span class="no">03</span><b>Checked outputs</b>What it cites must match your own sources.</div>
+        <div><span class="no">04</span><b>Written limits</b>Code, not the model’s judgement, sets every limit.</div>
+        <div><span class="no">05</span><b>People decide</b>Anything that matters stops with a named person.</div>
+        <div><span class="no">06</span><b>A full record</b>Every decision shows what was checked and why.</div>
+        <div><span class="no">07</span><b>Safe by default</b>When it’s in doubt, it stops.</div>
+        <div class="all"><span class="no">The promise</span><b>Change the model. Keep the rules.</b>All seven sit outside the model.</div>
+      </div>
+      <div class="po-lives"><div class="k">Where it lives</div><p class="big">On hardware you own, wherever you choose.</p><p>Your data never leaves your network. You buy the hardware, or we supply it at cost.</p></div>
+      <div class="po-safe-foot"><span>Admin Core runs inside all seven protections today.</span><a href="bracton.html">More about Bracton <span aria-hidden="true">&rarr;</span></a></div>
+    </section>
+    </div>
+
+    <!-- HOW IT BEGINS -->
+    <section class="po-sec">
+      <p class="po-eyebrow">How it begins</p>
+      <h2 class="po-h2">It begins with <b>a quiet conversation.</b></h2>
+      <div class="po-steps"><div class="s1"><small>01</small><b>A conversation</b>We talk for half an hour, in confidence. It costs nothing.</div><div class="s2"><small>02</small><b>A proposal</b>We agree what each colleague may do alone, at a fixed price.</div><div class="s3"><small>03</small><b>Shadow, then live</b>You watch it work before it acts. Admin Core goes live in ten working days.</div></div>
+      <div class="po-lower">
+        <div>
+          <p class="po-k2">In writing</p>
+          <ul class="po-commit"><li>We sign an NDA before you say a word.</li><li>Our founder leads your build.</li><li>You own the hardware and all your data.</li><li>Nothing goes out in your name until someone you’ve named approves it.</li><li>We never connect a colleague to anything that moves money.</li><li>It gives no investment, tax or legal advice.</li></ul>
+        </div>
+        <blockquote class="po-founder">
+          <p>&ldquo;I built Bracton because I wouldn’t trust an AI that relied on good behaviour. Our colleagues take the paperwork off your people, and a person still decides everything that matters.&rdquo;</p>
+          <footer><b>Jonathan Clark</b>, Founder. Fellow of the BCS, and formerly acting Chief Transformation Officer at Pay.UK.</footer>
+        </blockquote>
+      </div>
+      <div class="po-mission">
+        <p>QuantumColleagues is half owned by an asset locked community interest company. Every Admin Core deployment funds free post-AI training for two people.</p>
+        <div class="po-badges"><img src="seuk-badge.png" alt="Certified Social Enterprise" width="56" height="56"><img src="ce-badge.png" alt="Cyber Essentials certified" width="47" height="56"></div>
+      </div>
+    </section>
+
+    <!-- ENQUIRY -->
+    <div class="join-section" id="enquire">
+        <div class="join-inner">
+            <h2 class="join-title">Ask for a private conversation.</h2>
+            <p class="join-sub">Tell us a little about your office and what takes your time. Jonathan replies himself, in confidence.</p>
+            <form class="join-form" id="privateOfficeForm" onsubmit="handlePrivateOffice(event)">
+                <input class="join-input" type="text" id="privateOfficeName" placeholder="Your name" required="" autocomplete="name">
+                <input class="join-input" type="email" id="privateOfficeEmail" placeholder="your@email.com" required="" autocomplete="email">
+                <textarea class="join-input" id="privateOfficeMessage" placeholder="A few lines about your office, and what you would like help with"></textarea>
+                <button class="join-btn" type="submit">Get in touch</button>
+                <p style="font-size:0.72rem;line-height:1.5;color:#8a8a8a;margin-top:0.3rem;text-align:center;">We use your details only to reply to you. Read our <a href="privacy.html" style="color:inherit;text-decoration:underline;">Privacy Policy</a>.</p>
+            </form>
+            <p class="join-thanks" id="privateOfficeThanks" style="display:none;">Thank you. We will come back to you shortly.</p>
+            <p id="privateOfficeError" hidden style="font-size:0.85rem;color:#b3261e;margin-top:0.6rem;"></p>
+            <p style="font-size:0.78rem;color:#aaa;margin-top:0.8rem;">We will not add you to a list without asking first.</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <span class="logo-text" style="font-size:1rem;">
+            <span class="light">Quantum</span><span class="bold">Colleagues</span><span class="dot">.</span>
+        </span>
+        <span class="right">Quantum Colleagues Training Community Interest Company. <a href="index.html">quantumcolleagues.org</a> &nbsp;&middot;&nbsp; <a href="/thoughts/">Thoughts</a></span>
+    </footer>
+    <p style="text-align:center;font-size:0.68rem;color:#aaa;padding:0.3rem 0 0.8rem;line-height:1.5;">© QuantumColleagues Ltd 2026 · Company No. 17219359 · <a href="tel:+443338800712" style="color:inherit;text-decoration:none;">Tel 0333 880 0712</a> · 50% owned by Quantum Colleagues Training CIC (No. 17244034) &middot; <a href="https://www.pexels.com" style="color:inherit;text-decoration:none;">Photos: Pexels</a> &middot; <a href="privacy.html" style="color:inherit;">Privacy</a> &middot; <a href="https://www.google.com/preferences/source?q=quantumcolleagues.org" style="color:inherit;">Follow on Google</a></p>
+
+    <script>
+    (function(){
+    var EP='https://formsubmit.co/ajax/information@quantumcolleagues.org';
+    var form=document.getElementById('privateOfficeForm');
+    var nameEl=document.getElementById('privateOfficeName');
+    var emailEl=document.getElementById('privateOfficeEmail');
+    var msgEl=document.getElementById('privateOfficeMessage');
+    var thanksEl=document.getElementById('privateOfficeThanks');
+    var errEl=document.getElementById('privateOfficeError');
+    var btn=form?form.querySelector('button[type=submit]'):null;
+    var BTN_LABEL=btn?btn.innerHTML:'';
+    function succeed(){form.style.display='none';thanksEl.style.display='block';errEl.hidden=true;}
+    function fail(){
+        btn.disabled=false;btn.innerHTML=BTN_LABEL;
+        errEl.innerHTML='Sorry, that did not go through. Please email <a href="mailto:information@quantumcolleagues.org?subject=Private%20Office%20enquiry" style="color:inherit;">information@quantumcolleagues.org</a> instead.';
+        errEl.hidden=false;
+    }
+    window.handlePrivateOffice=function(e){
+        e.preventDefault();
+        errEl.hidden=true;
+        var name=(nameEl.value||'').trim();
+        var email=(emailEl.value||'').trim();
+        var message=(msgEl.value||'').trim();
+        if(!name){nameEl.focus();return;}
+        if(!email){emailEl.focus();return;}
+        btn.disabled=true;btn.innerHTML='Sending&hellip;';
+        fetch(EP,{
+            method:'POST',
+            headers:{'Content-Type':'application/json','Accept':'application/json'},
+            body:JSON.stringify({name:name,email:email,message:message,_subject:'Private Office enquiry from '+name,_replyto:email,_template:'table'})
+        }).then(function(r){return r.json();})
+          .then(function(d){if(String(d.success)==='true'){succeed();}else{fail();}})
+          .catch(function(){fail();});
+    };
+    })();
+    </script>
+
+<script src="qc-faces.js"></script></body></html>

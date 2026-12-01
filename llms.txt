@@ -10,6 +10,7 @@ QuantumColleagues Ltd (company number 17219359) is 50% owned by Quantum Colleagu
 - [Proust](https://quantumcolleagues.org/proust.html): an AI assistant with its own mailbox.
 - [Advisory](https://quantumcolleagues.org/advisory.html): advice for SMEs and regulated businesses on secure and responsible AI automation. We teach your team, and you own the capability rather than a contract.
 - [Bracton](https://quantumcolleagues.org/bracton.html): our deterministic safety layer around AI models, licensed on its own with implementation support, so your safeguards hold whichever model does the work.
+- [Private Office](https://quantumcolleagues.org/private-office.html): private AI for principals, families and their offices. A bespoke Admin Core, a private assistant, a private model and the joining up of what they already use, made to measure and kept on hardware they own.
 - [Products and services](https://quantumcolleagues.org/products.html): Admin Core, Proust, Advisory and Bracton on one page.
 
 ## Free resources

@@ -1,3 +1,8 @@
+## 2026-12-02 [C] Rules outside the model, page 3: the model "Drafts as authorised", not "Drafts only" (dev only, waits for Jonathan's Promote)
+- Jonathan, 2 Dec 07:57 UK: "Drafts only. *as authorised". Routine replies with their sources can go out without a person (content rules, control wording), so "Drafts only" overclaimed. Carousel page 3 and the PDF now say "Drafts as authorised" under "Any model", and the page 3 alt text says the same.
+- verify_thought_keep_rules.py checks that page 3 says "drafts as authorised" and that "drafts only" appears nowhere on the page: RED 75/76 before, GREEN 76/76 after. Old copies of the verifier and both builders keep the suffix .2026-12-02_pre_authorised; the carousel builder in the cloud session matches, sha256 65b5f8cf0f9b097e.
+- Not changed: the 18 November Bracton Thought's page 3 still says "Drafts only"; that waits for Jonathan.
+
 ## 2026-12-02 [C] Rules outside the model: each protection now says what it does and the worry it answers (dev only, waits for Jonathan's Promote)
 - Jonathan, 2 Dec 07:50 UK: "those 7 phrases don't carry enough weight for me"; 07:52 UK: "Yes" to pairing each protection with the worry it answers (the worries are in BRACTON_NOV2026.md) in the Thought and on carousel page 3.
 - thoughts/rules-outside-the-model.html: the bare list of seven names becomes a list of seven lines, each with the worry in bold and what the protection does in the approved public wording, for example "Can someone trick it? Guarded inputs: nothing reaches the model until our code has cleaned it and checked who sent it." It uses the Bracton Thought's list style (protections-css). Nothing held back is named.

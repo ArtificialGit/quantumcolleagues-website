@@ -1,3 +1,7 @@
+## 2026-12-02 [C] The rules outside the model PDF made flat, with a real title (dev only, waits for Jonathan's Promote)
+- Jonathan, 2 Dec 07:48 UK: "This pdf is struggling" (it would not open properly). Chrome's PDF was valid but carried the title "about:blank" and drew the card shadows and gradients as 20 soft masks and 22 shadings. thoughts/QC_Bracton_KeepTheRulesYours_LinkedIn_3pp.pdf is now built from the three checked page images, one flat image a page, titled "Bracton: keep the rules yours" (460 KB). The pages look the same.
+- make_thought_keep_rules_carousel.py (old copy .2026-12-02_pre_flatpdf; the copy in the cloud session matches, sha256 9df08f449e26569a) builds it. verify_thought_keep_rules.py (old copy .2026-12-02_pre_flatpdf) checks the title and that no soft mask or shading is left: RED 71/73 on the old PDF, GREEN 73/73 on the new.
+
 ## 2026-12-02 [C] Thought "Keep the rules outside the model, and you can use any model you like" dated 2 December and promoted
 - Jonathan, 2 Dec 07:27 UK: "Promote". As told to him at 23:43 UK, the Thought no longer says "today": the dek now says re:Invent was "on 1 December", and the Thought, its card, the sitemap and the feed are dated 2 December 2026, the day it goes live. Nothing else changed.
 - verify_thought_keep_rules.py (old copy .2026-12-02_pre_date) gains a check that the body says "on 1 December" and never "today"; RED 66/71 before, GREEN 71/71 after. build_thought_keep_rules.py (old copy .2026-12-02_pre_date) carries the new date and line.

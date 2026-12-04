@@ -1,3 +1,8 @@
+## 2026-12-04 [C] How we grow: the partner briefing is "one briefing", not a free one (dev only, waits for Jonathan's Promote)
+- Jonathan, 4 Dec 17:07 UK: "I don't give a free briefing, I give one briefing." 17:09 UK: "Yes" to correcting the website.
+- how-we-grow.html, Referral partners, The first step: "We give your team a free briefing on Admin Core, at our cost." now reads "We give your team one briefing on Admin Core." The mailto and the rest of the section are unchanged.
+- verify_how_we_grow_briefing.py: RED 1/5 before, GREEN 5/5 after. verify_how_we_grow_partners.py now checks for "one briefing" in place of the free briefing (old copy .2026-12-04_pre_onebriefing).
+
 ## 2026-12-02 [C] Rules outside the model, page 3: the model "Drafts as authorised", not "Drafts only" (dev only, waits for Jonathan's Promote)
 - Jonathan, 2 Dec 07:57 UK: "Drafts only. *as authorised". Routine replies with their sources can go out without a person (content rules, control wording), so "Drafts only" overclaimed. Carousel page 3 and the PDF now say "Drafts as authorised" under "Any model", and the page 3 alt text says the same.
 - verify_thought_keep_rules.py checks that page 3 says "drafts as authorised" and that "drafts only" appears nowhere on the page: RED 75/76 before, GREEN 76/76 after. Old copies of the verifier and both builders keep the suffix .2026-12-02_pre_authorised; the carousel builder in the cloud session matches, sha256 65b5f8cf0f9b097e.

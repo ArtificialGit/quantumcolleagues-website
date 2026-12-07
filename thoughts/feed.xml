@@ -7,7 +7,14 @@
     <language>en-gb</language>
     <atom:link href="https://quantumcolleagues.org/thoughts/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Our eight laws of AI</title>
+      <link>https://quantumcolleagues.org/thoughts/our-eight-laws-of-ai.html</link>
+      <guid isPermaLink="true">https://quantumcolleagues.org/thoughts/our-eight-laws-of-ai.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Asimov gave robots three laws. We think AI that does real work needs eight: four for the machine and four for the people who build it.</description>
+    </item>
     <item>
       <title>A force for good, from day one</title>
       <link>https://quantumcolleagues.org/thoughts/dumfries-house-principles.html</link>

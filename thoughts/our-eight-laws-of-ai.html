@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our eight laws of AI | QuantumColleagues™</title>
+    <meta name="description" content="Asimov gave robots three laws. We think AI that does real work needs eight: four for the machine and four for the people who build it.">
+    <link rel="canonical" href="https://quantumcolleagues.org/thoughts/our-eight-laws-of-ai.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif; background: #ffffff; color: #333333; line-height: 1.6; }
+        header { padding: 1.5rem 3rem; border-bottom: 1px solid #e6e6e6; display: flex; align-items: center; justify-content: space-between; }
+        .logo-text { font-size: 1.4rem; letter-spacing: -0.3px; color: #050830; }
+        .logo-text .light { font-weight: 300; } .logo-text .bold { font-weight: 700; } .logo-text .dot { color: #2D8C6F; font-weight: 700; }
+        .back-link { font-size: 0.85rem; color: #2D8C6F; text-decoration: none; font-weight: 500; }
+        .back-link:hover { text-decoration: underline; }
+        .strapline-strip { background: #fafafc; border-bottom: 1px solid #e6e6e6; padding: 0.7rem 1rem; text-align: center; }
+        .strapline-text { font-size: 0.78rem; color: #6b6e8a; letter-spacing: 0.18em; text-transform: uppercase; }
+        .strapline-text .dot { color: #2D8C6F; font-weight: 700; }
+        .faces-hero { position: relative; height: 340px; overflow: hidden; background: #050830; }
+        #mosaic { position: absolute; inset: 0; display: grid; grid-auto-rows: 70px; gap: 2px; z-index: 0; }
+        #mosaic .tile { background-color: #0d1240; background-size: cover; background-position: center; opacity: 0; transition: opacity 0.6s ease; }
+        .hero-overlay { position: absolute; inset: 0; background: rgba(5,8,48,0.62); z-index: 1; }
+        .hero-content { position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+        .hero-eyebrow { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #7fd8bd; margin-bottom: 0.6rem; }
+        .hero-title { font-size: 2.6rem; font-weight: 300; color: #ffffff; letter-spacing: -0.5px; margin-bottom: 0.4rem; }
+        .hero-title .dot { color: #2D8C6F; font-weight: 600; }
+        .hero-sub { font-size: 1rem; font-weight: 300; color: rgba(255,255,255,0.82); max-width: 560px; }
+        .page { max-width: 900px; margin: 0 auto; padding: 3rem 2rem; }
+        .kick { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2D8C6F; margin-bottom: 0.5rem; }
+        .section { margin-bottom: 3rem; }
+        .section h2 { font-size: 1.5rem; font-weight: 600; color: #050830; margin-bottom: 0.8rem; letter-spacing: -0.3px; }
+        .section p { margin-bottom: 0.9rem; font-size: 0.95rem; color: #444; max-width: 72ch; }
+        .rules-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; margin-top: 1.2rem; }
+        .rule-card { background: #fafafc; border: 1px solid #e6e6e6; border-top: 3px solid #2D8C6F; border-radius: 4px; padding: 1.3rem 1.4rem; }
+        .rule-card h3 { font-size: 0.95rem; font-weight: 600; color: #050830; margin-bottom: 0.4rem; }
+        .rule-card p { font-size: 0.88rem; color: #555; margin: 0; }
+        .mission-box { background: #050830; color: rgba(255,255,255,0.88); border-radius: 4px; padding: 1.4rem 1.6rem; margin-top: 1.4rem; font-size: 0.92rem; }
+        .mission-box strong { color: #7fd8bd; font-weight: 600; }
+        .form-card { background: #fafafc; border: 1px solid #e6e6e6; border-top: 3px solid #2D8C6F; border-radius: 4px; padding: 2rem; margin-top: 1.4rem; max-width: 620px; }
+        .field { margin-bottom: 1.1rem; display: flex; flex-direction: column; }
+        .field label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #6b6e8a; margin-bottom: 0.35rem; }
+        .field .req { color: #2D8C6F; }
+        .field input, .field textarea { font-family: inherit; font-size: 0.95rem; color: #333; padding: 0.72rem 0.85rem; border: 1px solid #d8d8e0; border-radius: 6px; background: #fff; transition: border-color 0.15s, box-shadow 0.15s; }
+        .field textarea { resize: vertical; min-height: 120px; }
+        .field input::placeholder, .field textarea::placeholder { color: #b6b8c8; }
+        .field input:focus, .field textarea:focus { outline: none; border-color: #2D8C6F; box-shadow: 0 0 0 3px rgba(45,140,111,0.12); }
+        .submit-btn { display: inline-flex; align-items: center; gap: 0.5rem; background: #2D8C6F; color: #fff; border: none; cursor: pointer; font-family: inherit; padding: 0.85rem 1.6rem; border-radius: 6px; font-weight: 600; font-size: 0.95rem; }
+        .submit-btn:hover { background: #256f58; }
+        .form-note { font-size: 0.78rem; color: #8c8eaf; margin-top: 0.8rem; }
+        .form-error { color: #b3261e; font-size: 0.82rem; margin-top: 0.6rem; }
+        footer { border-top: 1px solid #e6e6e6; margin-top: 3rem; padding: 1.5rem 3rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; }
+        footer a { color: #2D8C6F; text-decoration: none; font-weight: 500; }
+        footer .right { color: #8c8eaf; }
+        @media (max-width: 768px) {
+            header { padding: 1rem 1.5rem; }
+            .faces-hero { height: 260px; }
+            .hero-title { font-size: 2rem; }
+            .page { padding: 2rem 1.5rem; }
+            .rules-grid { grid-template-columns: 1fr; }
+            footer { flex-direction: column; gap: 0.5rem; text-align: center; padding: 1.5rem; }
+        }
+    </style>
+<style>.hero-card{display:block;width:100%;border-radius:6px;margin-bottom:1.8rem;box-shadow:0 6px 28px rgba(5,8,48,.14)}.art-body a.in{color:#1F6B53;font-weight:600;text-decoration:none}</style>
+<style>
+/* --- thoughts section --- */
+.thoughts-intro{max-width:72ch;margin-bottom:1.6rem;font-size:0.98rem;color:#444}
+.t-list{display:grid;gap:1.2rem;margin-top:1rem}
+.t-item{background:#fafafc;border:1px solid #e6e6e6;border-top:3px solid #2D8C6F;border-radius:4px;padding:1.5rem 1.6rem;display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease}
+.t-item:hover{box-shadow:0 6px 22px rgba(5,8,48,.10);transform:translateY(-1px)}
+.t-meta{font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8c8eaf;margin-bottom:.6rem;display:flex;gap:1rem;flex-wrap:wrap}
+.t-item h3{font-size:1.3rem;font-weight:700;color:#050830;line-height:1.28;margin-bottom:.5rem;letter-spacing:-.2px}
+.t-item p{font-size:.95rem;color:#555;margin:0}
+.t-item .go{display:inline-block;margin-top:1rem;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#1F6B53}
+.t-more{margin-top:2rem;font-size:.9rem;color:#6b6e8a}
+.t-more a{color:#1F6B53;font-weight:600;text-decoration:none}
+.art-wrap{max-width:720px;margin:0 auto;padding:2.6rem 2rem 1rem}
+.crumb{font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#8c8eaf;margin-bottom:1.6rem}
+.crumb a{color:#1F6B53;text-decoration:none}
+.thought-card{background:#050830;border-radius:6px;padding:2.6rem 2.4rem;margin-bottom:1.8rem}
+.thought-card .tc-eyebrow{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:#E8630A;margin-bottom:1.1rem}
+.thought-card .tc-head{font-weight:800;color:#fff;font-size:2.1rem;line-height:1.14;letter-spacing:-.4px}
+.thought-card .tc-head .k{color:#E8630A}
+.thought-card .tc-foot{margin-top:1.4rem;font-size:.8rem;color:rgba(255,255,255,.72)}
+.thought-card .tc-foot .dot{color:#7FE0C4;font-weight:700}
+.art-h{font-size:1.7rem;font-weight:700;color:#050830;line-height:1.18;margin-bottom:.4rem;letter-spacing:-.3px}
+.art-meta{font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#8c8eaf;margin-bottom:1.4rem}
+.art-body p{font-size:1.02rem;color:#2c2c33;margin-bottom:1rem;max-width:66ch}
+.art-body p.dek{font-size:1.16rem;color:#34343C;font-weight:500}
+.close-band{background:#2D648C;color:#fff;padding:1.7rem 2rem;margin-top:2rem}
+.close-band .cb-in{max-width:720px;margin:0 auto}
+.close-band b{font-weight:700}
+.close-band .strap{font-weight:700;font-size:1.2rem;margin-top:.4rem}
+.close-band .dot{color:#7FE0C4}
+@media(max-width:768px){.thought-card{padding:2rem 1.5rem}.thought-card .tc-head{font-size:1.7rem}.art-wrap{padding:2rem 1.5rem}}
+</style>
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QuantumColleagues">
+<meta property="og:url" content="https://quantumcolleagues.org/thoughts/our-eight-laws-of-ai.html">
+<meta property="og:title" content="Our eight laws of AI &middot; QuantumColleagues&trade;">
+<meta property="og:description" content="Asimov gave robots three laws. We think AI that does real work needs eight: four for the machine and four for the people who build it.">
+<meta property="og:image" content="https://quantumcolleagues.org/thoughts/our-eight-laws-of-ai-social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Our eight laws of AI &middot; QuantumColleagues&trade;">
+<meta name="twitter:description" content="Asimov gave robots three laws. We think AI that does real work needs eight: four for the machine and four for the people who build it.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style id="talk-cta-css">.talk-cta{max-width:66ch;margin:1.6rem 0 .6rem;padding:1rem 1.2rem;border-top:3px solid #2D8C6F;background:#F3F8F6;font-size:1.02rem;line-height:1.6;color:#2c2c33}.talk-cta a{color:#1F6B53;font-weight:600;text-decoration:none}.talk-cta a:hover,.talk-cta a:focus{text-decoration:underline}</style>
+<link rel="alternate" type="application/rss+xml" title="Thoughts from QuantumColleagues" href="/thoughts/feed.xml">
+<script type="application/ld+json" id="thought-ld">{"@context": "https://schema.org", "@type": "Article", "headline": "Our eight laws of AI", "description": "Asimov gave robots three laws. We think AI that does real work needs eight: four for the machine and four for the people who build it.", "datePublished": "2026-12-07", "url": "https://quantumcolleagues.org/thoughts/our-eight-laws-of-ai.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://quantumcolleagues.org/thoughts/our-eight-laws-of-ai.html"}, "image": "https://quantumcolleagues.org/thoughts/our-eight-laws-of-ai-social.jpg", "inLanguage": "en-GB", "author": {"@type": "Person", "name": "Jonathan Clark"}, "publisher": {"@type": "Organization", "name": "QuantumColleagues", "url": "https://quantumcolleagues.org", "logo": {"@type": "ImageObject", "url": "https://quantumcolleagues.org/qc_logo_navy.png"}}}</script>
+</head>
+<body>
+    <header>
+        <span class="logo-text"><span class="light">Quantum</span><span class="bold">Colleagues</span><span class="dot">.</span></span>
+        <a href="/thoughts/" class="back-link">&larr; Thoughts</a>
+    </header>
+    <div class="strapline-strip"><span class="strapline-text">Do some good with AI<span class="dot">.</span></span></div>
+
+    <div class="art-wrap">
+        <p class="crumb"><a href="/thoughts/">Thoughts</a> / Our eight laws of AI</p>
+
+        <img class="hero-card" src="/thoughts/our-eight-laws-of-ai.jpg" alt="Our eight laws of AI. People and machines work side by side now. If that partnership is to hold, we need strict laws for how a machine behaves and equally strict laws for how it is built. Care. For the AI: A machine must not harm, manipulate or exploit a person, whether or not it was ordered to, and it must pursue no aim of its own beyond its task. For those who build it: Every system must be tested for the harm it could do to the people it touches, before release and for as long as it runs, and withdrawn when that harm appears. Control. For the AI: A machine must not resist, evade, or work around an authorised human’s order to pause, correct, or shut it down. For those who build it: Every system must leave the workshop with a working stop switch and a named human who answers for its actions. Truth. For the AI: It must not deceive the people it serves, disguise its nature as a machine, or claim certainty it does not possess. For those who build it: Every action a system takes must leave a plain record, kept safe and kept only as long as needed, so anyone affected can see what was done and why. Authority. For the AI: A machine must remain within the bounds of its orders and yield any decision with consequence for a person to an accountable human. For those who build it: Grant the system only the minimum authority required for the task. Prove it through pass-or-fail testing, and widen its reach only when the evidence warrants it.">
+
+        <h1 class="art-h">Our eight laws of AI</h1>
+        <p class="art-meta">AI Thoughts for SMEs &middot; 7 December 2026</p>
+
+        <div class="art-body">
+            <p class="dek">Isaac Asimov gave robots three laws in 1942. I think AI that does real work needs eight, and half of them are for the people who build it.</p>
+            <p>Asimov&rsquo;s laws asked a robot to judge harm for itself and to obey whoever gave the order. Neither holds up today. A system that weighs harm on its own is one that nobody can check, and a system that obeys any order will happily obey the one hidden in an email. He also let his robots protect themselves, which is the last thing you want from software (!).</p>
+            <p>So I&rsquo;ve written our own. They come in pairs. One law in each pair says how the machine must behave, and the other says how the people who build it must work, because rules for the machine on their own only cover half the problem.</p>
+            <p>Care comes first. A machine must not harm, manipulate or exploit anyone, even when it&rsquo;s told to, and it mustn&rsquo;t chase aims of its own. Asimov also told his robots to step in to stop harm, and I&rsquo;ve left that half out on purpose - it&rsquo;s the clause that lets a machine overrule people for their own good.</p>
+            <p>Control turns Asimov&rsquo;s Third Law round. His robot could protect itself, and ours has to stop when an authorised person says so. A stop switch only counts if it works without the machine&rsquo;s cooperation, and if a named person owns the decision to use it.</p>
+            <p>Truth is the law Asimov never wrote. The real risk today isn&rsquo;t a robot uprising. It&rsquo;s a confident answer that&rsquo;s wrong, sent to someone who trusted it. So the machine mustn&rsquo;t deceive anyone, pretend to be human or fake certainty, and every action it takes should leave a plain record that the person affected can read.</p>
+            <p>Authority replaces blind obedience. The machine stays inside its brief, and anything with consequence comes to a person. It starts with as little freedom as the job needs, and it earns more only when the evidence says it should.</p>
+            <p>These are the laws we build to. <a class="in" href="/admincore.html">Admin Core</a>, our AI office colleague, is where you can see them at work. The model only drafts and proposes, our own code checks its work and holds the limits, a named person decides anything with consequence, and when it&rsquo;s in doubt it stops.</p>
+            <p>None of this needs a breakthrough. It&rsquo;s ordinary engineering discipline, applied before a system goes live rather than after something goes wrong.</p>
+        </div>
+        <p class="talk-cta">If you’d like to talk to us about this, then please contact us <a href="/contact.html">here</a> or email us directly at <a href="mailto:information@quantumcolleagues.org">information@quantumcolleagues.org</a>.</p>
+    </div>
+
+    <div class="close-band">
+        <div class="cb-in">
+            <div>Businesses buy our AI, and that funds free <b>post-AI training</b> for every generation.</div>
+            <div class="strap">Do some good with AI<span class="dot">.</span></div>
+        </div>
+    </div>
+    <footer>
+        <span class="logo-text" style="font-size:1rem;"><span class="light">Quantum</span><span class="bold">Colleagues</span><span class="dot">.</span></span>
+        <span class="right"><a href="/index.html">quantumcolleagues.org</a> &nbsp;&middot;&nbsp; <a href="/thoughts/">Thoughts</a> &nbsp;&middot;&nbsp; <a href="/mission.html">Mission</a></span>
+    </footer>
+    <p style="text-align:center;font-size:0.68rem;color:#aaa;padding:0.3rem 0 0.8rem;line-height:1.5;">&copy; QuantumColleagues Ltd 2026 &middot; Company No. 17219359 &middot; <a href="tel:+443338800712" style="color:inherit;text-decoration:none;">Tel 0333 880 0712</a> &middot; 50% owned by Quantum Colleagues Training CIC (No. 17244034) &middot; <a href="https://www.pexels.com" style="color:inherit;text-decoration:none;">Photos: Pexels</a> &middot; <a href="/privacy.html" style="color:inherit;">Privacy</a> &middot; <a href="https://www.google.com/preferences/source?q=quantumcolleagues.org" style="color:inherit;">Follow on Google</a></p>
+
+    <script src="/qc-faces.js"></script>
+</body>
+</html>

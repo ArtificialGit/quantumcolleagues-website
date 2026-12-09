@@ -8,7 +8,7 @@
 - verify_landing_simplify.py upkeep (old copy .2026-12-09_pre_tagline_cut): the tagline is now one exact line with no line break, and the cut line must be absent.
 - verify_bracton_page.py upkeep (old copy .2026-12-09_pre_subtitle_cut): products.html is read through undo_copy_trim(), which reverses exactly these two cuts from copy_trim_edits.json, all or none, before the Private Office set aside. Its checks are otherwise unchanged.
 - verify_how_we_grow_briefing.py and verify_how_we_grow_partners.py upkeep (old copies .2026-12-09_pre_copy_trim): their scope checks set aside products.html and index.html through local_search_changes() only when the files differ from their base by these cuts and nothing else. A stray edit to the home page still turns both RED (27/28 and FAIL).
-- The live site keeps the old copy until Jonathan says Promote.
+- Live: Jonathan said "Go" at 23:33 UK and main moved a6de080 to f9047cb, which also published the eight laws film fix. About a minute later verify_products_copy_trim --live GREEN 13/13, verify_local_search --live 78/78, verify_press_hub --live 157/157, verify_thought_hub --live 292/292 and verify_thought_eight_laws --live 79/79.
 
 ## 2026-12-09 [C] "Our eight laws of AI": the film opens on the robot slide, not a white page (dev only)
 - Jonathan, 9 Dec 11:13 UK: "Please update the video so the thumbnail at the start of the video is the robot not a blank white page". LinkedIn and Instagram take the first frame as the thumbnail, and the film faded in from white over 0.4 s, so frame 0 was blank.

@@ -1,3 +1,9 @@
+## 2026-12-10 [C] Home page heading: "from Northampton" removed, metadata kept (dev only)
+- Jonathan, 10 Dec 07:04 UK: "Remove the text \"from Northampton\"", "From the homepage", "But keep the metadata". The visible heading in index.html now reads "Artificial Intelligence for UK SMEs". The search title, the description, the social descriptions and the structured data still name Northampton, and the paragraph under the heading still says the company is based in Northampton and works across the UK, so verify_local_search.py stays GREEN.
+- verify_products_copy_trim.py extended first (old copy .2026-12-10_pre_h2): RED 24/28 before the edit, then GREEN. Its CHANGELOG checks now find each entry by its heading rather than reading the top entry.
+- Set aside by name: make_home_h2_edits.py writes home_h2_edits.json, now the newest layer of local_search_setaside.py (old copy .2026-12-10_pre_h2), so home_guard.py and the pinned scope checks reverse exactly this heading change, all or none. It is a layer of its own because the 9 Dec layer was already on main, and a combined layer did not match main (home_guard went False until it was split).
+- The live site keeps the old heading until Jonathan says Promote.
+
 ## 2026-12-09 [C] Products & Services subtitle removed, lede trimmed, home tagline cut to one line, home preview title for the UK (dev only)
 - Jonathan, 9 Dec 23:13 UK: remove "Two products, one advisory service, a practitioner pack and a Bracton licence, available now. One mission. Each earns the next." That was the whole page-subtitle paragraph under the PRODUCTS & SERVICES title in products.html, so the paragraph is removed and the title now sits directly above the divider.
 - Jonathan, 9 Dec 23:14 UK: delete " ignored by traditional AI providers" from the products.html lede. It now reads "Affordable, private, ready-to-use AI for SMEs and organisations." No other page carries that phrase.

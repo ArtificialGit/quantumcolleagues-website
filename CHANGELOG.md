@@ -1,3 +1,7 @@
+## 2026-12-15 [C] Press release: As the Casey Commission reports, QuantumColleagues shows how AI colleagues can take on care’s paperwork
+- Jonathan approved the text at 2026-12-15 13:46 UK ("13:45 UK: to the press release and the emails to journos. Yes, please proceed.") and gave the release command at 13:46 UK.
+- release.py built the card from the approved source (sha256 e0c0f3c52999), and build_press_hub.py and build_thought_hub.py made its page, its feed item, its sitemap line and its llms.txt line. verify_press_hub.py GREEN 197/197.
+
 ## 2026-12-15 [C] The green care film on the Thought "Every hour of paperwork is an hour away from people." (dev only)
 - Jonathan, 15 Dec 13:07 UK: "Add a video. The green one." thoughts/an-hour-away-from-people.html gains a block between the article and the contact line: the 58 second film (controls, plays inline, loads metadata only, no autoplay because it has a voice, poster, aria-label) and a note with the film's own credits: "The film runs for 58 seconds. Its photograph comes from Pexels, and its screens show a demonstration."
 - The note does not say that the voice is synthetic. The eight laws page says so for its film, but at 11:41 UK today Jonathan had the words "Synthetic voiceover" taken off this film, so the page follows that ruling. This difference between the two pages was put to him for his ruling.

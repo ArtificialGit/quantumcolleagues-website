@@ -7,7 +7,14 @@
     <language>en-gb</language>
     <atom:link href="https://quantumcolleagues.org/press-releases/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-    <lastBuildDate>Fri, 06 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>As the Casey Commission reports, QuantumColleagues shows how AI colleagues can take on care’s paperwork</title>
+      <link>https://quantumcolleagues.org/press-releases/ai-colleagues-for-care-paperwork.html</link>
+      <guid isPermaLink="true">https://quantumcolleagues.org/press-releases/ai-colleagues-for-care-paperwork.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>On the day of the Commission’s interim report, the Northamptonshire AI company has published a 58 second film and its view that secure, local and distributed AI can lift the paperwork from England’s 19,000 care organisations.</description>
+    </item>
     <item>
       <title>QuantumColleagues awarded 10,000 GPU hours on Isambard-AI to find the best AI models for UK social care</title>
       <link>https://quantumcolleagues.org/press-releases/airr-isambard-ai.html</link>

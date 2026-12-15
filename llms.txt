@@ -46,7 +46,7 @@ QuantumColleagues Ltd (company number 17219359) is 50% owned by Quantum Colleagu
 
 ## Press releases
 
-- [As the Casey Commission reports, QuantumColleagues shows how AI colleagues can take on care’s paperwork](https://quantumcolleagues.org/press-releases/ai-colleagues-for-care-paperwork.html): 15 December 2026.
+- [As the Casey Commission reports, QuantumColleagues shows how AI colleagues can take on care’s admin](https://quantumcolleagues.org/press-releases/ai-colleagues-for-care-paperwork.html): 15 December 2026.
 - [QuantumColleagues awarded 10,000 GPU hours on Isambard-AI to find the best AI models for UK social care](https://quantumcolleagues.org/press-releases/airr-isambard-ai.html): 6 November 2026.
 - [Career & Beyond reaches 1,200 users in its first week, the free careers tool that takes no data](https://quantumcolleagues.org/press-releases/career-beyond-week-one.html): 3 September 2026.
 - [QuantumColleagues launches Career & Beyond, a free career change tool for every generation](https://quantumcolleagues.org/press-releases/career-and-beyond.html): 21 July 2026.
